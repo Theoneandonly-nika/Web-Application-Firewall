@@ -20,3 +20,13 @@ docker compose down
 A successful request returns the sample Apache page through Nginx. Nginx limits each client to five requests per second with a burst of ten and returns HTTP 429 when the limit is exceeded.
 
 This demo covers the proxy and rate-limiting layer. It omits Anubis, TLS, and the production `isip-wafctl` scripts.
+
+## Deployment transaction journal
+
+The [transaction journal](scripts/isip_waf_transaction_journal.py) is an original ISIP WAF component. It records pending transitions, rejects overlapping activation attempts, and requires verification before committing activation or recovery. Run its isolated self-test on Linux from the repository root:
+
+```sh
+python3 scripts/isip_waf_transaction_journal.py selftest
+```
+
+The self-test uses temporary storage and does not change services.
