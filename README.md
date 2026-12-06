@@ -42,3 +42,25 @@ python3 scripts/isip_waf_nginx_limits.py draft.conf --socket /tmp/demo.sock --ex
 ```
 
 The standalone Docker Compose demo uses a TCP backend, so this renderer is for separate Unix-socket configurations.
+
+## Generate a draft from scratch
+
+The [route renderer](scripts/isip_waf_render_routes.py) builds draft Nginx and Anubis settings from explicit inputs. Its Nginx listener binds to IPv4 loopback. Run from the repository root:
+
+```sh
+python3 scripts/isip_waf_render_routes.py nginx --host demo.example --socket /tmp/demo.sock > draft.conf
+python3 scripts/isip_waf_nginx_limits.py draft.conf --socket /tmp/demo.sock --expected-routes 1 > draft-with-limits.conf
+python3 scripts/isip_waf_render_routes.py anubis-env --socket /tmp/demo.sock --backend 127.0.0.1:18082
+```
+
+The Anubis output uses a placeholder policy path. These commands generate review material locally without starting services.
+
+## Verify a bundle
+
+The [bundle verifier](scripts/isip_waf_verify_bundle.py) checks a directory against its `SHA256SUMS` file. It rejects changed or unexpected files and linked paths inside the bundle. Each manifest line uses a SHA-256 digest, two spaces, and a relative filename without whitespace. The manifest itself is excluded from the file inventory.
+
+```sh
+python3 scripts/isip_waf_verify_bundle.py path/to/bundle
+```
+
+Use a checksum manifest from a trusted source. A matching inventory establishes consistency with the manifest, while publisher authenticity requires an independently trusted digest or signature.
