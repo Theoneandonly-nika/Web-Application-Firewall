@@ -4,6 +4,22 @@ I designed and deployed a web application firewall for five research websites an
 
 The production architecture uses Nginx at the public edge, Anubis over a Unix socket for request evaluation, and Apache behind the proxy over loopback TLS.
 
+## Architecture and verification
+
+Read the [design and recovery walkthrough](docs/design.md) for the production architecture, the decisions behind the toolkit, and where each public component fits.
+
+Run the full offline smoke test on Linux:
+
+```sh
+python3 tests/smoke.py
+```
+
+You can also rehearse recovery of a verified draft in scratch storage:
+
+```sh
+python3 scripts/isip_waf_rehearse_restore.py ./waf-review --scratch /tmp
+```
+
 ## Quick start: build and verify a draft
 
 From a fresh checkout on Linux with Python 3:
