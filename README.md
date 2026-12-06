@@ -16,6 +16,17 @@ python3 scripts/isip_waf_offline.py selftest
 
 The build creates a new directory containing `nginx.conf`, `anubis.env.example`, and `SHA256SUMS`. It brings together the route renderer, rate limits, and checksum verifier. The self-test exercises transaction recovery in temporary storage. Use a fresh destination for each build.
 
+## Inventory an Apache virtual host
+
+The [offline inventory tool](scripts/isip_waf_apache_inventory.py) summarizes virtual hosts, aliases, listeners, and routing directives that warrant review. It reports routing directive names and line numbers while leaving out directive arguments and certificate paths.
+
+```sh
+python3 scripts/isip_waf_apache_inventory.py examples/apache-vhosts.conf
+python3 scripts/isip_waf_offline.py build ./waf-review --host demo.example --host www.demo.example
+```
+
+Use the inventory to review the hostnames before passing them to the bundle builder. The inventory reads one supplied file and flags Include directives without following them. Apache's effective runtime configuration requires separate verification.
+
 ## Try the local demo
 
 The [local demo](examples/local-demo/) demonstrates the Nginx-to-Apache proxy and request rate limiting with a synthetic site. It uses plain HTTP on your own machine. The only published port is bound to localhost.
