@@ -4,6 +4,18 @@ I designed and deployed a web application firewall for five research websites an
 
 The production architecture uses Nginx at the public edge, Anubis over a Unix socket for request evaluation, and Apache behind the proxy over loopback TLS.
 
+## Quick start: build and verify a draft
+
+From a fresh checkout on Linux with Python 3:
+
+```sh
+python3 scripts/isip_waf_offline.py build ./waf-review --host demo.example
+python3 scripts/isip_waf_offline.py verify ./waf-review
+python3 scripts/isip_waf_offline.py selftest
+```
+
+The build creates a new directory containing `nginx.conf`, `anubis.env.example`, and `SHA256SUMS`. It brings together the route renderer, rate limits, and checksum verifier. The self-test exercises transaction recovery in temporary storage. Use a fresh destination for each build.
+
 ## Try the local demo
 
 The [local demo](examples/local-demo/) demonstrates the Nginx-to-Apache proxy and request rate limiting with a synthetic site. It uses plain HTTP on your own machine. The only published port is bound to localhost.
