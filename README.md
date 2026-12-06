@@ -1,26 +1,22 @@
 # ISIP Web Application Firewall
 
-ISIP WAF is an operator toolkit for putting Nginx and Anubis in front of Apache. Nginx handles public HTTPS, Anubis evaluates requests over a Unix socket, and Apache continues to serve applications behind the proxy. The toolkit includes source for configuration preparation, verification, checkpointing, and rollback.
+I designed and deployed a web application firewall for five research websites and associated services across 13 hostnames. I also built `isip-wafctl` to manage configuration, verify changes, and support rollback.
 
-## Review the source
+The production architecture uses Nginx at the public edge, Anubis over a Unix socket for request evaluation, and Apache behind the proxy over loopback TLS.
 
-- `scripts/isip_wafctl.sh` is the operator entry point.
-- `scripts/isip_wafctl_utilities.sh` and `lib/` contain shared shell code.
-- The Python helpers in `scripts/` handle configuration, bundles, and transactions.
-- `config/examples/` contains blank environment templates.
+## Try the local demo
 
-This source preview uses reserved example domains and addresses. It does not include deployment bundles, generated state, or site configuration. Some operator commands require a separately prepared environment and use privileged system services. Review commands and supply your own configuration before attempting any deployment.
+The [local demo](examples/local-demo/) demonstrates the Nginx-to-Apache proxy and request rate limiting with a synthetic site. It uses plain HTTP on your own machine. The only published port is bound to localhost.
 
-No end-to-end deployment was run against this public snapshot. Use a disposable environment to evaluate it.
-
-## Explore the CLI
-
-From the repository root, list the available operator commands:
+With Docker Compose, run these commands from the repository root:
 
 ```sh
-bash scripts/isip_wafctl.sh help
+cd examples/local-demo
+docker compose up -d
+curl -i http://127.0.0.1:8080/
+docker compose down
 ```
 
-This command prints help without starting services or changing configuration.
-The source preview does not include the site fixtures referenced by some
-commands.
+A successful request returns the sample Apache page through Nginx. Nginx limits each client to five requests per second with a burst of ten and returns HTTP 429 when the limit is exceeded.
+
+This demo covers the proxy and rate-limiting layer. It omits Anubis, TLS, and the production `isip-wafctl` scripts.
