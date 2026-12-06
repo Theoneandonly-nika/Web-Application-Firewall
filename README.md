@@ -30,3 +30,15 @@ python3 scripts/isip_waf_transaction_journal.py selftest
 ```
 
 The self-test uses temporary storage and does not change services.
+
+## Render Nginx rate and concurrency limits
+
+The [offline renderer](scripts/isip_waf_nginx_limits.py) adapts the original WAF limits generator. It inserts shared rate and concurrency limits into a draft Nginx configuration that routes to a Unix socket. It takes the socket path and expected route count explicitly, rejects unexpected layouts, and prints the proposed configuration without changing the input file or reloading Nginx.
+
+For example, given a draft with one `proxy_pass http://unix:/tmp/demo.sock:;` directive inside a location and one top-level `http {` block:
+
+```sh
+python3 scripts/isip_waf_nginx_limits.py draft.conf --socket /tmp/demo.sock --expected-routes 1 > draft-with-limits.conf
+```
+
+The standalone Docker Compose demo uses a TCP backend, so this renderer is for separate Unix-socket configurations.
