@@ -1,0 +1,672 @@
+{
+  "schema": "isip-waf-public-reference-v1",
+  "source": "Canonical source supplied by the author; normalized public reference export",
+  "normalization": [
+    "Site-specific hosts/domains/IPs and personal paths/email replaced with reserved examples",
+    "Deployment-pinned digests replaced with illustrative SHA256 values",
+    "Historical docs marked as reference; runtime/staging/release artifacts excluded"
+  ],
+  "files": [
+    {
+      "path": "CATALOG.md",
+      "sha256": "94aa25089d9d21f5dab8adab7568bcd390988059f1af0916c43e101c94aadf06",
+      "lines": 153
+    },
+    {
+      "path": "README.md",
+      "sha256": "e52da57d9c8bd3c8715d930d01b26862809074d7e7caabb909dbb7af8c3b1a94",
+      "lines": 87
+    },
+    {
+      "path": "REFERENCE_CHECKS.py",
+      "sha256": "211ad8fc73949a0dc0bcb92dc6428a349cedd66a504ad91f2564212e614fd4b2",
+      "lines": 57
+    },
+    {
+      "path": "config/anubis/README.policy-history.md",
+      "sha256": "583851e47afe11fb5ad5b53b92513ba20b1963dd00c830c59cb31d1c7901ac52",
+      "lines": 23
+    },
+    {
+      "path": "config/anubis/compatibility-policy.yaml",
+      "sha256": "5f443cef908cac47e35dcf40d0e9343a76070c5f42d32b9620a2e909b953b45b",
+      "lines": 40
+    },
+    {
+      "path": "config/anubis/public-assets-policy.yaml",
+      "sha256": "f2ae358551db414032358f7eb0c31d0a45d46e8923e618f878bc39551d133213",
+      "lines": 87
+    },
+    {
+      "path": "config/anubis/public-courses-policy.yaml",
+      "sha256": "30dfc799e5361bb40e72f273311345b4e004cc741f77ae8f5a912a0026c0bd3f",
+      "lines": 57
+    },
+    {
+      "path": "config/anubis/public-images-policy-v2.yaml",
+      "sha256": "e07e2b1b5d1c1d93eeaf9802127e0f8aec568404dd7e5a007f1fee2c84825df4",
+      "lines": 48
+    },
+    {
+      "path": "config/anubis/public-images-policy.yaml",
+      "sha256": "2b70325156e6ae5fc45a3c20873fb527b751c525b670d6ae68659870ed3b91cf",
+      "lines": 46
+    },
+    {
+      "path": "config/anubis/public-sections-policy.yaml",
+      "sha256": "445da426514f300cbc18d9b8d78d6cdc19fefb97f490cbdf18e91e3f2c5cfe8c",
+      "lines": 72
+    },
+    {
+      "path": "config/anubis/public-static-assets-policy.yaml",
+      "sha256": "40b1e3e0a566ec1c13949ea4c514a6417f8bcfd64aec6ce3430980a9bef6bced",
+      "lines": 90
+    },
+    {
+      "path": "config/anubis/public-static-assets-v2-policy.yaml",
+      "sha256": "aba4ce538870c63dcd5a4a2e4f79318b0e055a5c04e4cf1be75d1f38de6660d9",
+      "lines": 91
+    },
+    {
+      "path": "config/anubis/staging-policy.yaml",
+      "sha256": "a47dd06d3e877958d5fbc5009f40406957c6128d9ce4aaeb6ed1c8588fb31132",
+      "lines": 34
+    },
+    {
+      "path": "config/examples/candidate.env.example",
+      "sha256": "a2bac1b75fb8b0dd3479b0b3318f1c8fe1930b3566ab5034ecca2d7ceb8435f2",
+      "lines": 14
+    },
+    {
+      "path": "config/examples/environment.env.example",
+      "sha256": "d2c77692e499c4c2d938152e9a3f9539efacb9de0ad33a1ee0b08e7f4810ef34",
+      "lines": 13
+    },
+    {
+      "path": "docs/AAREADME.classroom-deployment.md",
+      "sha256": "05c50930667c4d75f293fb38fae6876e50d3da55d53faad64b4c59acd4559de1",
+      "lines": 101
+    },
+    {
+      "path": "docs/AAREADME.classroom-limits.md",
+      "sha256": "1a40f03796f0f85af9852d220215effc0cd5a5ccddc36faab3834b456fded260",
+      "lines": 169
+    },
+    {
+      "path": "docs/AAREADME.operations.md",
+      "sha256": "e306b50d74651dc5f3f47e817e2906caa3c957562a2a1293cad63eb44eabfab1",
+      "lines": 135
+    },
+    {
+      "path": "docs/AAREADME.policy-frontend.md",
+      "sha256": "f14bd7e462753834e5af626fde1eb7cc849b5a3f2225e8d1d93dd6dce513a8dc",
+      "lines": 36
+    },
+    {
+      "path": "docs/AAREADME.public-assets.md",
+      "sha256": "8f69a2f89aaf26e161b4c8f366d9288e92968775e93b9f81e904bae61d5c6d58",
+      "lines": 28
+    },
+    {
+      "path": "docs/AAREADME.public-static-assets.md",
+      "sha256": "7bf0e3ff9b574aad818c43e9068de28776b06a7a84cfe7d17560f26f51586101",
+      "lines": 332
+    },
+    {
+      "path": "docs/AAREADME.relocation.md",
+      "sha256": "85bd26141bb686d7c531dd5c2d4bd3a6338660dc9fbdc47e1f3301cde4bd4e2f",
+      "lines": 27
+    },
+    {
+      "path": "docs/COMMANDS.md",
+      "sha256": "234928f8465aacaeed39e5057b4f1c0c2e82ec5ad7426e1372c49f66aeb3b249",
+      "lines": 95
+    },
+    {
+      "path": "docs/OPERATIONS.md",
+      "sha256": "9dc50f7a933f687545159f891645151f1579f53a5183dc5947c5c46ea79e5c56",
+      "lines": 122
+    },
+    {
+      "path": "docs/README.txt",
+      "sha256": "577d3057b0cb2942efed061131b186588ccb18c331c3632eb130066e5668cf37",
+      "lines": 555
+    },
+    {
+      "path": "docs/operations/ARCHITECTURE_AND_SECURITY.md",
+      "sha256": "07911733be651fc40d4c13618f1a2f49e3e4b96b1511aa46d2ab189b4450e1ca",
+      "lines": 213
+    },
+    {
+      "path": "docs/operations/CHANGE_MANAGEMENT_AND_HANDOVER.md",
+      "sha256": "94a91cd145187a931dc013fff2ae1aefa12140862762cfe48da9b19f6df8afba",
+      "lines": 188
+    },
+    {
+      "path": "docs/operations/COMMAND_CATALOG.md",
+      "sha256": "15914263cf296629162bb32201ba56a20cd40ba88f2972cdaf3d3e28b470d6fd",
+      "lines": 162
+    },
+    {
+      "path": "docs/operations/CURRENT_STATE_AND_FILES.md",
+      "sha256": "1d3bcb57a378d8d0a41edf3df028bc660d2e5aee09ffa7b06c6a5059d28fde03",
+      "lines": 173
+    },
+    {
+      "path": "docs/operations/DOCUMENTATION_MAINTENANCE.md",
+      "sha256": "4783ca18ef91e54689dfd94f9fb07e0b9b5e2db52bccfbbe7993c6cafbc922a6",
+      "lines": 133
+    },
+    {
+      "path": "docs/operations/INCIDENTS_AND_ANALYTICS.md",
+      "sha256": "7a59b3a855fdb799d5f89040cf027c964ce2c36b2b49e4babfa6c7a39ab48205",
+      "lines": 309
+    },
+    {
+      "path": "docs/operations/RUNBOOK.md",
+      "sha256": "013abd3dfbb79aaeb13384695e0f9e324e1d4409d2066c71086c92d19b4062ad",
+      "lines": 275
+    },
+    {
+      "path": "docs/operations/TESTS_AND_EVIDENCE.md",
+      "sha256": "9fe81e9bca87703901eb54d2e69c8c130bef2d4e2c5b6640f5430a905aa269dd",
+      "lines": 159
+    },
+    {
+      "path": "lib/isip_waf_config.sh",
+      "sha256": "20ea2d3f2d45dea73dd5d5d5015c0d6106fda4adbc5dd304214abcf04e138b69",
+      "lines": 356
+    },
+    {
+      "path": "research/cli.py",
+      "sha256": "f8355aaa1afba791cceb50e4a7f764c9e549b749e024089d4817ae3780f44f80",
+      "lines": 262
+    },
+    {
+      "path": "research/tests/test_inventory.py",
+      "sha256": "e93081aea0331756bc516211df6718fd126e75fda2adbf709335b63f9c7e7b3d",
+      "lines": 88
+    },
+    {
+      "path": "scripts/isip_waf_build_cutover_bundle.py",
+      "sha256": "11a37ba847afa094371556ec5d58a8e3b6d3435e3d743f60550afe72cca888d5",
+      "lines": 268
+    },
+    {
+      "path": "scripts/isip_waf_checkpoint.py",
+      "sha256": "ebb7f4d12409166b88b0f2fe07ef89a1636ae92198478b8a5cc879bbcb1cf160",
+      "lines": 372
+    },
+    {
+      "path": "scripts/isip_waf_classroom.py",
+      "sha256": "ba0a57770fed0f7d2e005d04de796a796eb9c36e42582a170d367e065a32cc39",
+      "lines": 130
+    },
+    {
+      "path": "scripts/isip_waf_classroom_install_cli.py",
+      "sha256": "44462e514c0b9ee0932c320239cf29c9bfe242d7db361b8f379b6eb3fd8d4f7a",
+      "lines": 73
+    },
+    {
+      "path": "scripts/isip_waf_classroom_live.py",
+      "sha256": "550dcc7e57f5d69fa959116ea57592769f3de2e2f9440caa0d78299393363ac0",
+      "lines": 302
+    },
+    {
+      "path": "scripts/isip_waf_cutover_transaction.py",
+      "sha256": "60fb8c442f2b905116356cc235b968561ce0548ee4157cadb0b1e858c4be1faa",
+      "lines": 294
+    },
+    {
+      "path": "scripts/isip_waf_inspect_production.py",
+      "sha256": "e829ccc33ecacc6799a6b3ae74d292d1f8b81fad76b790280e2c27442633f724",
+      "lines": 314
+    },
+    {
+      "path": "scripts/isip_waf_install_cutover.py",
+      "sha256": "e7df471ceed20aca24b102e491d2c657b606ed63446c0589e6d535b20d56e3fc",
+      "lines": 240
+    },
+    {
+      "path": "scripts/isip_waf_install_host_migration.py",
+      "sha256": "c3243e0bfb9783d7f6530aa48d3ac4d27c8f50f360acbcadbbee161b1d822c5e",
+      "lines": 290
+    },
+    {
+      "path": "scripts/isip_waf_live_adapter.py",
+      "sha256": "6e1670625bb8437271cd25c8cd690b00b5989532f6b133990406098e77b3d80a",
+      "lines": 572
+    },
+    {
+      "path": "scripts/isip_waf_nginx_limits.py",
+      "sha256": "c2c74ae289122c95a9a10c99dbf0a5edf70744b1eee1e5605333bc24f8da4a05",
+      "lines": 60
+    },
+    {
+      "path": "scripts/isip_waf_policy_update.py",
+      "sha256": "ac4f1193d1efdcb27de7553456db897d6f068968ebe6d748b5e4e090e3193292",
+      "lines": 367
+    },
+    {
+      "path": "scripts/isip_waf_prepare_active_anubis.py",
+      "sha256": "44e01fd3f8c0c7bc7ed99945d7e17b291bf2266b3277a071c6d23efa9e3691a8",
+      "lines": 371
+    },
+    {
+      "path": "scripts/isip_waf_prepare_backend.py",
+      "sha256": "0658a935e2d031a93f7a3a7669518e52ee96f1be7753214f033868346c0ff939",
+      "lines": 391
+    },
+    {
+      "path": "scripts/isip_waf_prepare_backend_v2.py",
+      "sha256": "4327fbcf1bd08d42b19834b8746a5cd322aa74d565e1a09ad9d85c62b019fb39",
+      "lines": 391
+    },
+    {
+      "path": "scripts/isip_waf_prepare_frontend.py",
+      "sha256": "9c46bfeca5e8c9c8936b461e13f80d2d13e6de546456c2fc1a425d688aea191d",
+      "lines": 332
+    },
+    {
+      "path": "scripts/isip_waf_prepare_host_migration.py",
+      "sha256": "e53005bf2999c597b1912ed5458e50a88e2cbf690de9e1c49b2a7205cb4ffa8e",
+      "lines": 285
+    },
+    {
+      "path": "scripts/isip_waf_prepare_production_candidate.py",
+      "sha256": "b08f7f0dafd796a3bb3e49aa36d35cfd409203c5469ae222246063aff497b694",
+      "lines": 432
+    },
+    {
+      "path": "scripts/isip_waf_prepare_rollback.py",
+      "sha256": "b3a78b1a400247c30e57eddf41fe0f66b04d7d1377d71544987db655a87a407f",
+      "lines": 414
+    },
+    {
+      "path": "scripts/isip_waf_production_gate.py",
+      "sha256": "8cab2fcc300b2c11daa5104db068c629870883a49ee6b4981528e7204eabe5ff",
+      "lines": 211
+    },
+    {
+      "path": "scripts/isip_waf_production_routes.py",
+      "sha256": "24752edd711edb423927de3a348db8f70c9d43639cf417f0eb3c6f6e2885df39",
+      "lines": 296
+    },
+    {
+      "path": "scripts/isip_waf_recovery_prepare.py",
+      "sha256": "936fbdcc5de5a1091cb58eb1b3c30623121992dc9bfc1087d08b9aa5f5f0e4de",
+      "lines": 368
+    },
+    {
+      "path": "scripts/isip_waf_recovery_targets.py",
+      "sha256": "3741610efc539e6ddfe2d06185612da3fae02a50fbd46dbd83b463ead075a31b",
+      "lines": 244
+    },
+    {
+      "path": "scripts/isip_waf_restore_stage.py",
+      "sha256": "c8c34e43a32bc58e7e4b0589e5372261d3caaf102b742c78a1d48c58a8526d1c",
+      "lines": 341
+    },
+    {
+      "path": "scripts/isip_waf_socket_stage.py",
+      "sha256": "ba12bf801831382e938c0dc7cea834da26710a7416f48f5b31d0b867f1fec9f9",
+      "lines": 209
+    },
+    {
+      "path": "scripts/isip_waf_stage_routes.py",
+      "sha256": "9d6df59985d1018f6a22c61d7f910c90ef65ccb1b5d04dffa2a15e173cec93c4",
+      "lines": 377
+    },
+    {
+      "path": "scripts/isip_waf_transaction_journal.py",
+      "sha256": "149a762881fed73d75500b149487444979487d48d3362bea8fd3cccac5909b28",
+      "lines": 376
+    },
+    {
+      "path": "scripts/isip_wafctl.sh",
+      "sha256": "81567c9c763270c45c95e516df9160a6a43a20323fabcc9b3021c682d7caf9aa",
+      "lines": 1143
+    },
+    {
+      "path": "scripts/isip_wafctl_utilities.sh",
+      "sha256": "d0b9b634308561bf14ed896e15aeeca70d90450884768a2187d4d554d9c8c4aa",
+      "lines": 6981
+    },
+    {
+      "path": "tests/install_isip_waf_checkpoint.py",
+      "sha256": "f509c0ea4b403608d7d3e26e174cecd056ce6795d27e6c3728d63f48b7e15242",
+      "lines": 133
+    },
+    {
+      "path": "tests/install_isip_waf_lifecycle.py",
+      "sha256": "7d5481085cd4e60561962406b428d2c91c806f7dadc5386931787eea63b535d3",
+      "lines": 229
+    },
+    {
+      "path": "tests/install_isip_waf_promote.py",
+      "sha256": "747bb18efe6a05216c226348d8aec47851a428a12d3b5849a0b0dbc5f4038793",
+      "lines": 151
+    },
+    {
+      "path": "tests/isip_waf_activate.sh",
+      "sha256": "f25b9c19449b13e4fe6d263934591361bfc75e71854086d1dbe456a22ed0e2a7",
+      "lines": 115
+    },
+    {
+      "path": "tests/isip_waf_anubis_apache_tls_test.py",
+      "sha256": "ea235d953b34add29d2a9dbc14380d2d4ff10780d99d12983822a157a4da47fd",
+      "lines": 318
+    },
+    {
+      "path": "tests/isip_waf_anubis_dynamic_socket_test.py",
+      "sha256": "e6ea4006d50b9d793a274a88ff8909d7e334489387a60be2e55a86df70eba53e",
+      "lines": 581
+    },
+    {
+      "path": "tests/isip_waf_anubis_enforcement_test.py",
+      "sha256": "8818f1b112a977bbc789947cad79b20f2aa83e11e642b8d40d9f23f65a55e607",
+      "lines": 385
+    },
+    {
+      "path": "tests/isip_waf_anubis_integration_test.py",
+      "sha256": "97127b81fe8c5e4a37d37742addfedd8b053f466e305c9be502ed900e56f003f",
+      "lines": 228
+    },
+    {
+      "path": "tests/isip_waf_anubis_policy_test.py",
+      "sha256": "5512e229157d7afee441888f2b996856d594b975a9f28395102a38a75c44b30e",
+      "lines": 136
+    },
+    {
+      "path": "tests/isip_waf_apache_backend_config_test.py",
+      "sha256": "70f82c5696d961fb74c043057b2e51b79775b2630d1c3ab37ad8ab2dc8249168",
+      "lines": 206
+    },
+    {
+      "path": "tests/isip_waf_apache_backend_live_test.py",
+      "sha256": "a250b87e6bff4a6bf4af6404757326ba89432319e172386ed773517b30cb60bf",
+      "lines": 300
+    },
+    {
+      "path": "tests/isip_waf_apache_https_test.py",
+      "sha256": "4729559095149a8185a2f665137f1d8d6892ef199e8cf551c07fd8afaec29435",
+      "lines": 568
+    },
+    {
+      "path": "tests/isip_waf_apache_multidomain_test.py",
+      "sha256": "1e7939e283eac4e540bb78ff5196e1c5fe2ca89f0129dd9c2a7177d48c48b412",
+      "lines": 773
+    },
+    {
+      "path": "tests/isip_waf_apache_recovery_audit.py",
+      "sha256": "ef7bf7cca021cc2a53ea894912157637780d36c92ddf8d41141f89a022a15428",
+      "lines": 182
+    },
+    {
+      "path": "tests/isip_waf_apache_runtime_test.py",
+      "sha256": "f76abfa3413ab55d879740719bb8461d1e10e30079a3a6a30267547d0352fe12",
+      "lines": 346
+    },
+    {
+      "path": "tests/isip_waf_apache_tcp_boundary_test.py",
+      "sha256": "f979a8186e4829b2af173693e5d308473eeace274768f3fc87c176404f1e93f1",
+      "lines": 303
+    },
+    {
+      "path": "tests/isip_waf_backend_bypass_test.py",
+      "sha256": "a78df91106c3af20cb08e3fcc72d7c8d253fbcd5515c762f85ed55db908c29cf",
+      "lines": 168
+    },
+    {
+      "path": "tests/isip_waf_candidate_0006_runtime_test.py",
+      "sha256": "ef43518be0db03ffd780e9bcf6d801bf3b020a643860d6c686bcc647d00942a7",
+      "lines": 776
+    },
+    {
+      "path": "tests/isip_waf_candidate_0008_apache_tls_test.py",
+      "sha256": "123996efafd585f20ab8faebf1410930aa2739d5dfd817e914077e3810efefbd",
+      "lines": 717
+    },
+    {
+      "path": "tests/isip_waf_candidate_0008_combined_security_test.py",
+      "sha256": "7315eebec2ad98ccbbb74e63e22f0c7009f57f091d502105c31396752e16371a",
+      "lines": 848
+    },
+    {
+      "path": "tests/isip_waf_candidate_0008_dynamic_https_test.py",
+      "sha256": "52238c67df333eec52a6d926121b0665d4254fcca05dadf894ee98832c32cb2b",
+      "lines": 548
+    },
+    {
+      "path": "tests/isip_waf_candidate_0008_policy_acceptance_test.py",
+      "sha256": "dc695fc4b9c66977d55a984d29c5e53a99473747f066ab7d5fd0eef6becac5ff",
+      "lines": 324
+    },
+    {
+      "path": "tests/isip_waf_candidate_0008_security_gate_test.py",
+      "sha256": "8750e251589c8de25ee78738251f4a911e4852ce1b4ff4a2ab80c66fa79c7ef0",
+      "lines": 212
+    },
+    {
+      "path": "tests/isip_waf_checkpoint_apache_boot_test.py",
+      "sha256": "dd89aeef1b96b3c121813a53b8ac968b1f78ebef329bf70689e9297d5cbd463e",
+      "lines": 240
+    },
+    {
+      "path": "tests/isip_waf_checkpoint_boot_test.py",
+      "sha256": "50da21878c339a02d39e8b32d1cdd060ba8f24665335f016da11b1d609a4a090",
+      "lines": 253
+    },
+    {
+      "path": "tests/isip_waf_checkpoint_runtime_test.py",
+      "sha256": "d5670152de7dd016cb88cf922f49b4ddd0cd874e979bed2a1d3285f8344b886f",
+      "lines": 201
+    },
+    {
+      "path": "tests/isip_waf_classroom_test.py",
+      "sha256": "2d0ec8373bbb985650187ce4289b893d607e51f2f009e888a0cfed9595beb715",
+      "lines": 263
+    },
+    {
+      "path": "tests/isip_waf_classroom_transaction_test.py",
+      "sha256": "39b82051c9f7f2e31a0e156a61262e2f083dc8d816cb47bfc531d947610f93e5",
+      "lines": 188
+    },
+    {
+      "path": "tests/isip_waf_clientip_integration_test.py",
+      "sha256": "69650845af24b04e848cb8051167efc3a7c7b9a99ed6a52bfa6bcb99380d3558",
+      "lines": 225
+    },
+    {
+      "path": "tests/isip_waf_combined_boundary_test.py",
+      "sha256": "b9b9fd439359491b8d8fd4774d22e0d729084bf954beeadfc5c78908a69e3a41",
+      "lines": 634
+    },
+    {
+      "path": "tests/isip_waf_crash_test.sh",
+      "sha256": "d568b2625f5c3d200d87604c3e7523caa7b8b07fe11a3f38576ad0aab1d07caf",
+      "lines": 252
+    },
+    {
+      "path": "tests/isip_waf_cross_uid_socket_test.py",
+      "sha256": "ea4381b45a6f32e318b91060bb31be8ed196e1dea5b7cbc7ddfcfdbe94e6e881",
+      "lines": 271
+    },
+    {
+      "path": "tests/isip_waf_cutover_adapter_selftest.py",
+      "sha256": "aae3794353e478e14c85715a2df714ed8dc407b748ecbe5affa4bd53d544f60b",
+      "lines": 197
+    },
+    {
+      "path": "tests/isip_waf_cutover_rehearsal_test.sh",
+      "sha256": "f8753d1fe5d50621f7c293b99b993ffa7da0bb54b43b3d8ef108fb233dd38a07",
+      "lines": 428
+    },
+    {
+      "path": "tests/isip_waf_fail2ban_auto_enforcement_test.py",
+      "sha256": "0d2b9916ccecd466d777906a6e118fa1c6dd49488a05a42f502e77db78b70ca2",
+      "lines": 367
+    },
+    {
+      "path": "tests/isip_waf_fail2ban_enforcement_test.py",
+      "sha256": "7473ca9e339bb2e4e750296a19fb7c153bd15556ceba96cedde5305984eb3867",
+      "lines": 362
+    },
+    {
+      "path": "tests/isip_waf_fail2ban_filter_test.py",
+      "sha256": "8fafd76b20075ba260228f39fcec45566d6b7c1a4df01d656b4c449101b09a71",
+      "lines": 352
+    },
+    {
+      "path": "tests/isip_waf_failure_test.sh",
+      "sha256": "5a4f2a19fb2cde6eef7b3379512b6bbb288e05ee29531adfa2c77728d117257c",
+      "lines": 201
+    },
+    {
+      "path": "tests/isip_waf_full_chain_rehearsal.py",
+      "sha256": "3fec0720d8d58d86b160ee210a99375ee122d40947dc9702cfb013b026849b14",
+      "lines": 377
+    },
+    {
+      "path": "tests/isip_waf_https_integration_test.sh",
+      "sha256": "01c9fcf14ed6ccb4ea18c8c4ba98de23e1d8abc262bb58e09753c909821d3b09",
+      "lines": 715
+    },
+    {
+      "path": "tests/isip_waf_https_stage_test.py",
+      "sha256": "7f2538a9cebaa812e143cbdf2ef3892d980175386c530acc230ac0767c449b69",
+      "lines": 740
+    },
+    {
+      "path": "tests/isip_waf_integration_test.sh",
+      "sha256": "51285360d12aad256ce883e6431f7987da59bf8d3f08270f71f6dea721112e8b",
+      "lines": 388
+    },
+    {
+      "path": "tests/isip_waf_lifecycle_test.sh",
+      "sha256": "80798e33665769d86e82860d89a99ab3e8ef24d3ad41917fb8eddd47b609b5bf",
+      "lines": 352
+    },
+    {
+      "path": "tests/isip_waf_listener_handoff_test.py",
+      "sha256": "fe76d6e8d6e7b3159dcb7260c9ad0bf14280a4806bef955fdaa2aaba9fa72f42",
+      "lines": 1147
+    },
+    {
+      "path": "tests/isip_waf_live_stage_test.py",
+      "sha256": "f1808425459a4c37daac60e84f27811a84b0017df7a7e75c4148f108eb3aed14",
+      "lines": 648
+    },
+    {
+      "path": "tests/isip_waf_mini_patch_1_selftest.py",
+      "sha256": "27604375059e33b5e405c09c1ab2e5f23f6a1c083040644a5017768598030bc6",
+      "lines": 59
+    },
+    {
+      "path": "tests/isip_waf_mini_patch_2_selftest.py",
+      "sha256": "899aebf2f43f26d7776d0674247c69583c3606fe5e5477552d7bdc10a1aad29c",
+      "lines": 70
+    },
+    {
+      "path": "tests/isip_waf_nginx_apache_integration_test.py",
+      "sha256": "b1deaeb544778ee1df156bf3da2c59aa625e9746d0743ef0039f3cee98c38c2a",
+      "lines": 368
+    },
+    {
+      "path": "tests/isip_waf_nginx_syntax_rehearsal.sh",
+      "sha256": "7ee8fbbb4f6588ae4845bb28504fe0f719ba1d0cdbc4331af894417c943f7f25",
+      "lines": 378
+    },
+    {
+      "path": "tests/isip_waf_patch4_private.sh",
+      "sha256": "eaf34cfbac26470cb69a37cde9c8b3b3c5bd029476cab95dc3ee36a73012570a",
+      "lines": 99
+    },
+    {
+      "path": "tests/isip_waf_policy_frontend_selftest.py",
+      "sha256": "ee5ca5951540801d611cff8b59dbf0842e677a1eca8bb63b153df9b49166f10b",
+      "lines": 165
+    },
+    {
+      "path": "tests/isip_waf_policy_update_selftest.py",
+      "sha256": "280acb413fc0391f1311353a7cd1b6c195e8f6e8b8486e0862029464aa03c7d1",
+      "lines": 202
+    },
+    {
+      "path": "tests/isip_waf_production_baseline_test.py",
+      "sha256": "1dae8304ca305fefcfc2df212b6c18926b96666f291f0ced8ddae0b7decbb4aa",
+      "lines": 377
+    },
+    {
+      "path": "tests/isip_waf_promote.sh",
+      "sha256": "1c208b80d3e051734f80553f6ed0a2b2be251c448f1f0dbae8a7a47799311264",
+      "lines": 172
+    },
+    {
+      "path": "tests/isip_waf_real_apache_boundary_test.py",
+      "sha256": "50af791f85b56fc2022387dbb47c69ce6bf32989f5652919a19aaf05ea819c7c",
+      "lines": 401
+    },
+    {
+      "path": "tests/isip_waf_recovery_test.sh",
+      "sha256": "7b34b8c6481616ab5854dbd66a8e7106baad6a99ce28a8ea1f2af5de1278fad2",
+      "lines": 288
+    },
+    {
+      "path": "tests/isip_waf_release_test.sh",
+      "sha256": "e290a36105bb58188336639b44f891fa73a7f458295aa753f083be629a26a3e5",
+      "lines": 486
+    },
+    {
+      "path": "tests/isip_waf_rollback.sh",
+      "sha256": "2ed959cb790d9c9064df4e052909d13c48f16347450d2dbf880dd468dc1b6839",
+      "lines": 84
+    },
+    {
+      "path": "tests/isip_waf_security_test.sh",
+      "sha256": "390e5fa6f06160f0c522c6ab808da1fab663e252ed9ba20882a412668aa9dd47",
+      "lines": 516
+    },
+    {
+      "path": "tests/isip_waf_selftest.sh",
+      "sha256": "0d562b0aa3d2aad17453ede8388f38f27454e5d6e676a088f1f6c9f05b7da433",
+      "lines": 444
+    },
+    {
+      "path": "tests/isip_waf_service_identity_audit.py",
+      "sha256": "8dbb7e4ea1d1d960874568dc8d32a6f2638d7430228af1c5bd5f5ebb0b62d749",
+      "lines": 375
+    },
+    {
+      "path": "tests/isip_waf_socket_boundary_test.py",
+      "sha256": "164a77e9c1b6ec289fc376228d88794113983f9b3d3caa9dacb4735a08a3aacf",
+      "lines": 210
+    },
+    {
+      "path": "tests/isip_waf_state_test.sh",
+      "sha256": "a071567ccf4c190e3def6d876a0d1853cce0526af409d9f7bc03886f963580c3",
+      "lines": 248
+    },
+    {
+      "path": "tests/isip_waf_unix_integration_test.py",
+      "sha256": "89216a8cf5a8a022688383b72d1abe1463489ed0b0c8c2b9c7b1ab4fa7d31b03",
+      "lines": 357
+    },
+    {
+      "path": "tests/waf-remoteip-audit.sh",
+      "sha256": "8d1a1759d031e19d06e58b82c0f99dfe5ea0eff1a54da2ea787401faaf05d45d",
+      "lines": 237
+    },
+    {
+      "path": "tests/waf-remoteip-netns-test.sh",
+      "sha256": "dd5dc2b11aacbb02176807a1512445b44701bc3382fe32d59fac89185106eccf",
+      "lines": 314
+    },
+    {
+      "path": "tests/waf-remoteip-test.sh",
+      "sha256": "f19b7565fd65cf5d335c06319da1fa87d173745252c601cb1c978a31003eeaaf",
+      "lines": 346
+    }
+  ],
+  "canonical_source_files": 129
+}

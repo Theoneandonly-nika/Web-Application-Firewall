@@ -1,0 +1,40 @@
+# Public reference policy example; preserve backend authentication and review before use.
+# file: /home/example-user/isip_waf/config/anubis/compatibility-policy.yaml
+#
+# revision history:
+# 20261107 (NE): Add narrowly scoped research statistics JSON client exception.
+#
+# Staging-only compatibility candidate for the existing HTTPS WAF runner.
+# Preserve browser challenges while testing an automated JSON client path.
+# This path is not yet certified as a production download/API exemption.
+# The policy applies to all hosts sharing this Anubis instance.
+# Do not broaden exemptions to all /projects or arbitrary file extensions.
+#
+bots:
+  # Keep robots metadata accessible without executing JavaScript.
+  - name: compatibility-robots
+    expression: 'path == "/robots.txt"'
+    action: ALLOW
+
+  # Keep the browser favicon request exempt.
+  - name: compatibility-favicon
+    expression: 'path == "/favicon.ico"'
+    action: ALLOW
+
+  # Rehearse non-browser access to this exact analytics JSON endpoint.
+  - name: compatibility-neuronix-analytics-json
+    expression: 'path == "/projects/neuronix/analytics/awstats_public/awstats_bytes.json"'
+    action: ALLOW
+
+  # Require clearance for every other request in the staging experiment.
+  - name: compatibility-browser-challenge
+    expression: "true"
+    action: CHALLENGE
+    challenge:
+      algorithm: fast
+      difficulty: 2
+
+status_codes:
+  CHALLENGE: 429
+
+# end of file

@@ -1,0 +1,72 @@
+# Public reference policy example; preserve backend authentication and review before use.
+# file: /home/example-user/isip_waf/config/anubis/staging-policy.yaml
+#
+# revision history:
+# 20261107 (NE): Initial reviewed staging policy for Anubis 1.28.2.
+#
+# Keep essential public metadata accessible to non-JavaScript clients.
+# Challenge all other routes to confirm real browser clearance in staging.
+# This is NOT a final production policy: bots, APIs, accessibility,
+# research download clients, and crawler access need owner review.
+#
+bots:
+  # Permit browsers and download scripts throughout these sections.
+  # Apache authentication and Nginx traffic limits remain in effect.
+  - name: public-academic-sections
+    expression: >-
+      method in ["GET", "HEAD"] &&
+      host in ["research.example.test", "www.research.example.test"] &&
+      (
+        path in ["/publications", "/projects", "/courses", "/patents"] ||
+        path.startsWith("/publications/") ||
+        path.startsWith("/projects/") ||
+        path.startsWith("/courses/") ||
+        path.startsWith("/patents/")
+      )
+    action: ALLOW
+
+  # Allow coursework access from browsers and command-line clients.
+  # Apache authentication and frontend traffic limits remain in effect.
+  - name: public-courses-access
+    expression: >-
+      method in ["GET", "HEAD"] &&
+      host in ["research.example.test", "www.research.example.test"] &&
+      (path == "/courses" || path.startsWith("/courses/"))
+    action: ALLOW
+
+  # Public conference images, including the canonical redirect destination.
+  - name: public-conference-images
+    expression: >-
+      method in ["GET", "HEAD"] &&
+      host in ["www.research.example.test", "research.example.test"] &&
+      path in [
+        "/conferences/ieee_spmb/2020/images/ieee_filmstrip.jpg",
+        "/images/general/logos/nedc/v03/logo_nedc_transparent_v03_lowres.png",
+        "/images/general/logos/ieee/ieee_logo.jpg",
+        "/images/general/logos/ieee/ieee_logo_blue.jpg",
+        "/images/general/logos/ieee/ieee_sp_logo.jpg"
+      ]
+    action: ALLOW
+
+  # Permit robots.txt for ordinary automated clients.
+  - name: stage-robots-metadata
+    expression: 'path == "/robots.txt"'
+    action: ALLOW
+
+  # Permit the browser's favicon request without a challenge.
+  - name: stage-favicon
+    expression: 'path == "/favicon.ico"'
+    action: ALLOW
+
+  # Force browser challenge for all other requests while evaluating staging.
+  - name: stage-challenge
+    expression: "true"
+    action: CHALLENGE
+    challenge:
+      algorithm: fast
+      difficulty: 2
+
+status_codes:
+  CHALLENGE: 429
+
+# end of file

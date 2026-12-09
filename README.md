@@ -2,7 +2,7 @@
 
 ![Stack: Nginx + Anubis + Apache](https://img.shields.io/badge/Stack-Nginx%20%2B%20Anubis%20%2B%20Apache-7366bb?style=flat-square) ![Tools: Python](https://img.shields.io/badge/Tools-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Demo: Docker Compose](https://img.shields.io/badge/Demo-Docker%20Compose-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-**[Quick start](#quick-start-build-and-verify-a-draft)** · **[Architecture](docs/design.md)** · **[Local demo](#try-the-local-demo)** · **[Offline tests](#architecture-and-verification)**
+**[Full toolkit](toolkit/README.md)** · **[Quick start](#quick-start-build-and-verify-a-draft)** · **[Architecture](docs/design.md)** · **[Local demo](#try-the-local-demo)** · **[Offline tests](#architecture-and-verification)**
 
 ---
 
@@ -18,6 +18,22 @@ The production architecture uses Nginx at the public edge, Anubis over a Unix so
 | **isip-wafctl** | Production administration, verification and recovery |
 
 > This repository contains reusable offline review tools and a local demo. The complete production administration toolkit is not a drop-in public deployment package.
+
+## Original toolkit source
+
+The [full toolkit reference](toolkit/README.md) adds **29 administration scripts, 67 test/rehearsal sources, the shared configuration library, research inventory helpers, policy examples and operations documentation** from my original WAF work.
+
+It includes the `isip-wafctl` dispatcher and utilities, guarded policy transactions, classroom limits, durable cutover/rollback logic, checkpoints, Unix-socket staging, host migration and recovery helpers.
+
+The export contains over 44,000 lines of source and documentation. Deployment identifiers and pinned digests have been normalized. It is a **sanitized reference snapshot**, not a production installation bundle. See the [source catalog](toolkit/CATALOG.md) and [publication review](docs/PUBLIC_EXPORT.md).
+
+Run the reviewed source checks without sudo:
+
+```sh
+python3 toolkit/REFERENCE_CHECKS.py
+```
+
+The original runtime rehearsals have additional prerequisites and are not run automatically. The generic offline workflow and local demo below remain the runnable public entry points.
 
 ## Architecture and verification
 
