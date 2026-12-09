@@ -1,8 +1,23 @@
-# ISIP Web Application Firewall
+![Web Application Firewall](assets/banner.svg)
+
+![Stack: Nginx + Anubis + Apache](https://img.shields.io/badge/Stack-Nginx%20%2B%20Anubis%20%2B%20Apache-7366bb?style=flat-square) ![Tools: Python](https://img.shields.io/badge/Tools-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Demo: Docker Compose](https://img.shields.io/badge/Demo-Docker%20Compose-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+**[Quick start](#quick-start-build-and-verify-a-draft)** · **[Architecture](docs/design.md)** · **[Local demo](#try-the-local-demo)** · **[Offline tests](#architecture-and-verification)**
+
+---
 
 I designed and deployed a web application firewall for five research websites and associated services across 13 hostnames. I also built `isip-wafctl` to manage configuration, verify changes, and support rollback.
 
 The production architecture uses Nginx at the public edge, Anubis over a Unix socket for request evaluation, and Apache behind the proxy over loopback TLS.
+
+| Layer | Responsibility |
+| --- | --- |
+| **Nginx** | Public frontend, request rate and concurrency controls |
+| **Anubis** | Request evaluation through a Unix socket |
+| **Apache** | Backend application service over loopback TLS |
+| **isip-wafctl** | Production administration, verification and recovery |
+
+> This repository contains reusable offline review tools and a local demo. The complete production administration toolkit is not a drop-in public deployment package.
 
 ## Architecture and verification
 
