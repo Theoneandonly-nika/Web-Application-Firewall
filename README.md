@@ -6,7 +6,11 @@
 
 ---
 
-I designed and deployed a web application firewall for five research websites and associated services across 13 hostnames. I also built `isip-wafctl` to manage configuration, verify changes, and support rollback.
+## Live production deployment
+
+I designed and deployed this web application firewall at ISIP. It has been live since November 2026 and currently protects **four research websites**. I maintain the deployment and built `isip-wafctl` to manage configuration and policy changes, verify releases, and roll back changes when needed.
+
+After cutover, I verified public HTTPS routing and browser challenges. I also updated the production policy to restore scripted access to public research resources and verified the changes with public probes.
 
 The production architecture uses Nginx at the public edge, Anubis over a Unix socket for request evaluation, and Apache behind the proxy over loopback TLS.
 
